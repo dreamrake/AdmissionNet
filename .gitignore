@@ -1,0 +1,37 @@
+# Local environments and editor state
+/.venv/
+/.venv-1/
+/.vnv/
+/.vscode/
+
+# Project data directories
+MIMIC_*_Models/Deep_Learning_Baselines/src/subjectidlist.csv
+MIMIC_*_Models/AdmissionNet_Models/MIMIC_IV_Data/
+MIMIC_*_Models/AdmissionNet_Models/general_hospital_mortality_prediction_inputs/
+MIMIC_*_Models/AdmissionNet_Models/icu_mortality_prediction_inputs/
+MIMIC_*_Models/Deep_Learning_Baselines/data/
+MIMIC_*_Models/Deep_Learning_Baselines/outputs/
+
+# Saved model artifacts
+MIMIC_*_Models/AdmissionNet_Models/prediction_tasks/saved_hospital_models/
+MIMIC_*_Models/AdmissionNet_Models/prediction_tasks/saved_icu_models/
+
+# Checkpoints and training artifacts
+**/checkpoints/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+*.ckpt
+*.h5
+*.keras
+*.pt
+*.pth
+*.bin
+
+# Large tabular exports and arrays
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pkl
+*.joblib
